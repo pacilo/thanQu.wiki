@@ -10,8 +10,9 @@
 1. Node.js + Express
 2. EJS Template Engine
 3. Naver nCloud Server: Windows 2012
-4. Android
+4. Sequelize + PostgreSQL
+5. Android (Student)
 
 ## Web Server Info
 1.255.54.240:80<br>
-1.255.54.240:8080
+1.255.54.240:8080 (Sub)
