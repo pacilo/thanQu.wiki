@@ -10,7 +10,7 @@
 1. Node.js + Express
 2. EJS Template Engine
 3. Naver nCloud Server: Windows 2012
-4. Sequelize + PostgreSQL
+4. MySQL
 5. Android (Student)
 
 ## Web Server Info
